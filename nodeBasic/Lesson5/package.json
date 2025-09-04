@@ -1,0 +1,21 @@
+{
+  "name": "lesson5",
+  "version": "1.0.0",
+  "description": "this in npm testing Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" :"nodemon index.js"
+  },
+  "keywords": [
+    "npm",
+    "node.js"
+  ],
+  "author": "Jakia Sultana",
+  "license": "ISC",
+  "dependencies": {
+    "nodemon": "^3.1.9",
+    "random-fruits-name": "^1.10.1",
+    "random-movie": "^1.4.3"
+  }
+}
